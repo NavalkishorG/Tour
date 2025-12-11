@@ -1,0 +1,12 @@
+
+assets/
+output/
+test/
+
+
+venv/
+__pycache__/
+.env
+*.log
+*.tmp
+*.pyc

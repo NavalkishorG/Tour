@@ -1,0 +1,2 @@
+
+- pan.py -> making panorama from the images 
